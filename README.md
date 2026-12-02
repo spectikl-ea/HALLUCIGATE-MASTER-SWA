@@ -1,2 +1,2 @@
-# hallucigate-master-swa
-Private source repository for a static website intended for GitHub Pages
+# HALLUCIGATE-MASTER-SWA
+Public source repository for HALLUCIGATE MASTER TM. static website (SWA) intended for GitHub Pages
