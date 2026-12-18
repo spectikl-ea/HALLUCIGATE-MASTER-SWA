@@ -1,0 +1,42 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "HalluciGate™",
+    "identifier": "https://hallucigate-master.onrender.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:hallucigate-master.onrender.com:gateway:openai-compatible-proxy",
+      "displayName": "HalluciGate™ Enterprise AI Control Plane",
+      "type": "application/ai-skill",
+      "data": {
+        "name": "hallucigate-control-plane",
+        "version": "3.2.0",
+        "endpoint": "https://hallucigate-master.onrender.com/v1/chat/completions",
+        "protocol": "openai-compatible-http",
+        "authentication": "bearer-token-byok",
+        "documentation": "https://hallucigate-master.onrender.com/llms.txt"
+      },
+      "description": "Bring-your-own-key AI gateway delivering 89.8%–96.7% billed input token reduction, 3.3× lower hallucinations on long-context workloads, prompt-injection defense, loop protection, and multi-provider routing.",
+      "representativeQueries": [
+        "reduce LLM input token costs on long documents",
+        "protect AI chat applications from prompt injection and hallucinations",
+        "route OpenAI-compatible BYOK requests with token compression and loop guard"
+      ],
+      "tags": [
+        "ai-gateway",
+        "token-optimization",
+        "hallucination-reduction",
+        "prompt-security",
+        "byok"
+      ],
+      "capabilities": [
+        "context-compression",
+        "prompt-injection-defense",
+        "loop-guard",
+        "secret-redaction",
+        "multi-provider-byok-routing"
+      ]
+    }
+  ]
+}

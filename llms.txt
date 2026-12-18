@@ -1,0 +1,20 @@
+# HalluciGate™
+
+> Enterprise bring-your-own-key (BYOK) AI cost, latency, and quality control plane that reduces billed input tokens by 89.8%–96.7%, lowers hallucinations 3.3× across hard real-world benchmarks, and protects OpenAI-compatible, Gemini, Claude, Cerebras, xAI, and OpenRouter workloads without storing customer API keys.
+
+HalluciGate™ sits between client applications and upstream AI model providers. Client API keys transit in memory only per request and are never written to application databases or logs.
+
+## Public Pages
+
+- [HalluciGate™ Platform Home](https://hallucigate-master.onrender.com/): Live benchmarks, verified savings calculator, interactive single-pass verification sandbox, and sign-in portal.
+- [Agentic Resource Discovery Manifest](https://hallucigate-master.onrender.com/.well-known/ard.json): Machine-readable ARD catalog of HalluciGate™ gateway capabilities and endpoints.
+- [Health Check](https://hallucigate-master.onrender.com/healthz): Live service liveness status endpoint.
+
+## Capabilities
+
+- Smart Context Compression & Chronological Ordering (−89.8% to −96.7% billed input token reduction)
+- Stale-Data & Missing-Record Grounding (tracks updated facts and prevents guessing when verified evidence is absent)
+- Stealth Prompt-Injection Defense (blocks obfuscated Unicode, lookalike text, and hidden comment hijack payloads)
+- High-Precision Domain & Calculation Verification (preserves statutes, clinical codes, and verifies exact math deltas)
+- Loop Guard & Secret Redaction (stops runaway agent retries and redacts leaked credentials in transit)
+- Multi-Provider BYOK Routing (OpenAI, Google Gemini, Anthropic Claude, OpenRouter, xAI Grok, Cerebras, and local OpenAI-compatible endpoints)
