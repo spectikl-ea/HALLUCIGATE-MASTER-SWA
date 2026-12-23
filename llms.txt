@@ -1,0 +1,19 @@
+# HalluciGate™ — Enterprise AI Cost & Quality Control Plane
+
+> Bring-your-own-key (BYOK) OpenAI-compatible AI gateway that reduces billed LLM input tokens by 99.4%–99.95%, achieves 16/16 (100%) live pass with 0 poison leaks and 0 hallucinations across Gemini and Llama, stops unanswerable prompts at 0 tokens in 15–19 ms, and runs 11.5× faster on local archive scans and 3.2× faster on ingest safety screening.
+
+## Primary Links
+- Live Web Application: https://hallucigate-master.onrender.com/
+- OpenAI-Compatible Gateway Base URL: https://hallucigate-master.onrender.com/v1
+- Android Releases: https://github.com/spectikl-ea/HALLUCIGATE-MASTER--RELEASES
+- Agent Registry Discovery Manifest: https://hallucigate-master.onrender.com/.well-known/ard.json
+
+## Verified Public Outcomes
+- Real U.S. Federal Files (1,115 records, ~2.06M raw tokens): 16/16 (100.0%) pass, 0/16 poison exposure, 0 hallucinations on both Gemini Flash-Lite (12,406 billed tokens, −99.4%, 4/4 unanswerables at 0t in 15–19 ms) and Llama 3.1 8B (11,034 billed tokens, −99.5%, 479 ms avg).
+- Local Engine Speed (v3.2): 11.5× faster dormant archive scanning (3.18 ms across 10,000 records), 3.2× faster ingest safety screening, 15% faster bulk indexing, and 16% lower local p95 query latency (28.3 ms).
+- 2M-Token Blind Vault & 5M-Token Gauntlet: 15/15 top-ranked hits and 8/8 zero-token abstentions at 2M tokens (99.990% suppressed); 23/23 (100.0%) pass and −99.95% tokens at 5M tokens with the optional Thinking Cap sidecar.
+
+## Key Capabilities
+- Drop-in OpenAI-compatible proxy supporting Google Gemini, OpenAI, Anthropic Claude, Cerebras, OpenRouter, xAI Grok, and local Ollama.
+- Client BYOK privacy: upstream provider keys transit in memory only per request and are never stored in application databases or logs.
+- Built-in prompt-injection quarantine, zero-token unanswerable gating, runaway agent loop protection, and secret redaction out of the box in a 1.9 MB footprint.
