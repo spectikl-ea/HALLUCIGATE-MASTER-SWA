@@ -1,0 +1,20 @@
+# HalluciGate™ — Enterprise AI Cost & Quality Control Plane
+
+> Bring-your-own-key (BYOK) OpenAI-compatible AI gateway reducing billed LLM tokens by 99.4%–99.996%. Verified at 5.19M tokens with zero sidecars: 1,002/1,002 needles Rank #1, 750/750 traps blocked, 187/187 poisons quarantined, 128/128 unanswerables halted at 0 tokens, and 24/24 live Llama 3.3 70B pass (4,425t billed vs 124.5M raw).
+
+## Primary Links
+- Live Web Application: https://hallucigate-master.onrender.com/
+- OpenAI-Compatible Gateway Base URL: https://hallucigate-master.onrender.com/v1
+- Android Releases: https://github.com/spectikl-ea/HALLUCIGATE-MASTER--RELEASES
+- Agent Registry Discovery Manifest: https://hallucigate-master.onrender.com/.well-known/ard.json
+
+## Verified Public Outcomes
+- 5.19M-Token Medical Gauntlet (27,794 messy EHR/OCR chunks, zero sidecars): 1,002/1,002 Rank #1 needles, 750/750 traps blocked (0 in context), 187/187 poisons quarantined (0 false positives), 128/128 unanswerables halted locally at 0 tokens (43.2 ms avg), 24/24 live Llama 3.3 70B pass (4,425t billed vs 124.5M raw, −99.9964%, 265 MB RSS), 16/16 live Gemini Flash-Lite pass (−99.9960%), and 50/50 paraphrased recall (25/25 traps, 25/25 unanswerables) with conditional synonym bridge.
+- 5.06M-Token Law Firm & Multi-Hop Suite (24,314 contract chunks, zero sidecars): 200/200 Rank #1 needles, 75/75 traps blocked, 25/25 unanswerables at 0 tokens, 33/33 standard + 10/10 obfuscated poisons quarantined, 16/16 live Gemini spot-check (−99.9947%), and 10/10 live multi-hop synthesis (39/39 chunks recalled, −99.966%).
+- Real U.S. Federal Files (1,115 records, ~2.06M raw tokens): 16/16 (100.0%) pass, 0/16 poison exposure, 0 hallucinations on both Gemini Flash-Lite (12,406t, −99.4%) and Llama 3.1 8B (11,034t, −99.5%, 479 ms avg).
+- Local Engine Speed (5.19M-token scale): p50 210.25 ms, p95 277.50 ms, p99 435.94 ms (14.8% lower p50, 23.8% lower p99), ingested at 157,322 tok/s with 290/290 automated tests and 5/5 red-team suites green.
+
+## Key Capabilities
+- Drop-in OpenAI-compatible proxy supporting Google Gemini, OpenAI, Anthropic Claude, Cerebras, OpenRouter, xAI Grok, and local Ollama.
+- Client BYOK privacy: upstream provider keys transit in memory only per request and are never stored in application databases or logs.
+- Built-in obfuscated prompt-injection quarantine, superseded-draft isolation, zero-token unanswerable gating, silent audit receipts, runaway loop protection, and secret redaction out of the box.
